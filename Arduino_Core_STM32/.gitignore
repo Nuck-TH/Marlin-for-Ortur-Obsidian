@@ -1,0 +1,50 @@
+# Specific
+astyle.out
+boards.local.txt
+platform.local.txt
+path_config.json
+update_config.json
+
+# Backup
+*.bak
+*.gho
+*.ori
+*.swp
+*.tmp
+
+# macOS
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Patch
+*.orig
+*.rej
+
+# Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VisualStudioCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+/Debug_STM32F103RF/
+/Release_STM32F103RF/
+/Debug_OrturV60/
+/Debug_OrturV60_BASE/
+/Release_OrturV60_BASE/
+/Debug_OrturV53/
+/Release_OrturV53/
+/Release_OrturV61_BASE/
+/Debug_OrturV61_BASE/
+/Release_Debug_OrturV61_BASE/
+/Release_OrturV64_DOUBLE/
+/Release_Debug_OrturV64_DOUBLE/
+/Debug_OrturV64_DOUBLE/
